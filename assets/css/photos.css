@@ -1,0 +1,10 @@
+:root{
+  --photo-healthcare: url("../images/stock/healthcare.jpg");
+  --photo-agriculture: url("../images/stock/agriculture.jpg");
+  --photo-horticulture: url("../images/stock/horticulture.jpg");
+  --photo-shellfish-gathering: url("../images/stock/shellfish-gathering.jpg");
+  --photo-food-drink-processing-packaging: url("../images/stock/food-drink-processing-packaging.jpg");
+  --photo-hero: url("../images/stock/hero.jpg");
+  --photo-about: url("../images/stock/about.jpg");
+  --photo-people: url("../images/stock/people.jpg");
+}

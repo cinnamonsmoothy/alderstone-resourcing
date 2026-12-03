@@ -1,0 +1,47 @@
+.site-loader {
+  display: none;
+}
+
+html.loader-active {
+  overflow: hidden;
+  background: #102e2e;
+}
+
+.loader-active body > :not(.site-loader) {
+  visibility: hidden;
+}
+
+.loader-active.loader-revealing body > :not(.site-loader) {
+  visibility: visible;
+}
+
+.loader-active .site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: #102e2e;
+  opacity: 1;
+  transition: opacity 550ms ease;
+  cursor: progress;
+}
+
+.site-loader.is-leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.site-loader-logo {
+  display: block;
+  width: min(440px, 82vw, 66vh);
+  width: min(440px, 82vw, 66svh);
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-active .site-loader {
+    transition-duration: 120ms;
+  }
+}

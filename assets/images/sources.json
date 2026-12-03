@@ -1,0 +1,42 @@
+{
+  "healthcare": {
+    "id": 29372727,
+    "source": "https://www.pexels.com/photo/elderly-caregiver-assisting-senior-woman-at-home-29372727/",
+    "url": "https://images.pexels.com/photos/29372727/pexels-photo-29372727.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  },
+  "agriculture": {
+    "id": 6877845,
+    "source": "https://www.pexels.com/photo/people-working-in-a-field-harvesting-crops-6877845/",
+    "url": "https://images.pexels.com/photos/6877845/pexels-photo-6877845.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  },
+  "horticulture": {
+    "id": 6508547,
+    "source": "https://www.pexels.com/photo/man-person-people-woman-6508547/",
+    "url": "https://images.pexels.com/photos/6508547/pexels-photo-6508547.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  },
+  "shellfish-gathering": {
+    "id": 8824667,
+    "source": "https://www.pexels.com/photo/fishing-sea-mountains-nature-8824667/",
+    "url": "https://images.pexels.com/photos/8824667/pexels-photo-8824667.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  },
+  "food-drink-processing-packaging": {
+    "id": 5953687,
+    "source": "https://www.pexels.com/photo/woman-in-uniform-working-on-food-industry-factory-5953687/",
+    "url": "https://images.pexels.com/photos/5953687/pexels-photo-5953687.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  },
+  "hero": {
+    "id": 6877971,
+    "source": "https://www.pexels.com/photo/people-working-in-a-field-6877971/",
+    "url": "https://images.pexels.com/photos/6877971/pexels-photo-6877971.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  },
+  "about": {
+    "id": 29267520,
+    "source": "https://www.pexels.com/photo/diverse-team-meeting-in-modern-office-space-29267520/",
+    "url": "https://images.pexels.com/photos/29267520/pexels-photo-29267520.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  },
+  "people": {
+    "id": 36812120,
+    "source": "https://www.pexels.com/photo/greenhouse-workers-using-digital-tablet-for-plant-care-36812120/",
+    "url": "https://images.pexels.com/photos/36812120/pexels-photo-36812120.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
+  }
+}
