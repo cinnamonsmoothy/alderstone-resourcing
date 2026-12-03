@@ -12,10 +12,23 @@
 .legal-table th{background:var(--pale);width:38%;color:var(--navy)}
 .legal-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
 .legal-content .btn{text-decoration:none}
-.legal-disclosure{padding-top:28px;margin-top:30px;border-top:1px solid #ffffff33;font-size:13px;line-height:1.8}
-.legal-disclosure p{margin-bottom:8px;max-width:none}
-.legal-disclosure a{text-decoration:underline;text-underline-offset:3px}
-.legal-disclosure nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:12px}
+.footer-bottom{margin-top:40px;padding-top:28px;border-top:1px solid #ffffff22}
+.footer-company{font-size:12px;line-height:1.8;color:#c7d8d1}
+.footer-company strong{font-size:13px;color:#fff;font-weight:600}
+.footer-company p{margin:6px 0;max-width:none}
+.footer-company a{display:inline}
+.footer-bottom-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;margin-top:24px;font-size:12px;color:#c7d8d1}
+.footer-legal-links{display:flex;gap:22px}
+.footer-legal-links a{margin:0}
+.sitehoney-credit{display:inline-flex!important;align-items:center;gap:5px;margin:0!important;padding:10px 15px;border:1px solid #ffffff30;border-radius:8px;color:#fff!important;text-decoration:none!important;white-space:nowrap;transition:background .2s,border-color .2s}
+.sitehoney-credit:hover{background:#ffffff0d;border-color:var(--gold)}
+.sitehoney-credit:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.legal-page-nav{display:flex;flex-wrap:wrap;gap:12px 24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.legal-document{border:1px solid var(--line);margin-top:20px;background:#fff}
+.legal-document summary{padding:22px;font:600 19px/1.4 var(--font);color:var(--navy);cursor:pointer}
+.legal-document-body{padding:0 24px 24px}
+.legal-content section{scroll-margin-top:110px}
+@media(max-width:600px){.footer-bottom-row{align-items:flex-start;flex-direction:column}.footer-company{font-size:11px}.legal-document-body{padding:0 16px 16px}.legal-document summary{padding:18px}}
 .privacy-note{font-size:14px;line-height:1.6;margin-top:18px}
 .print-only{display:none}
 @media print{html,body{background:white!important;color:black!important}header,.footer,.whatsapp-float,.skip,.legal-actions,.site-loader{display:none!important}.hero{background:none!important;color:black!important;min-height:0!important}.hero::before,.hero::after{display:none!important}.hero .hero-inner{padding:0!important}.hero h1{color:black!important;font-size:28px!important}.hero p{color:black!important}.section{padding:12px 0!important}.container{width:100%!important}.legal-content{max-width:none;font:11pt/1.5 Arial,sans-serif}.legal-content h2{font-size:16pt;break-after:avoid}.legal-table{font-size:10pt}.legal-table tr{break-inside:avoid}.legal-note{background:white}.print-only{display:block}.reveal{opacity:1!important;transform:none!important}a{color:black!important}}
