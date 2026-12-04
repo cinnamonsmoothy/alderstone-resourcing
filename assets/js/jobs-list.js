@@ -122,7 +122,7 @@
         '<h3>' + escapeHtml(job.title) + '</h3>' +
         '<div class="job-meta">' + metadata + '</div></div>' +
         '<span class="job-card-action">View role</span>' +
-        '<a class="job-card-link" href="' + 'job.html?job=' + encodeURIComponent(job.slug) + '" aria-label="View ' + escapeHtml(job.title) + '"></a>' +
+        '<a class="job-card-link" href="/vacancies/role/?job=' + encodeURIComponent(job.slug) + '" aria-label="View ' + escapeHtml(job.title) + '"></a>' +
         '</article>';
     }).join('');
     if (failed) {

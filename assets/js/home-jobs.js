@@ -41,7 +41,7 @@
         });
         content.append(meta);
         const link = element('a', 'job-card-link');
-        link.href = 'vacancies/job.html?job=' + encodeURIComponent(job.slug);
+        link.href = '/vacancies/role/?job=' + encodeURIComponent(job.slug);
         link.setAttribute('aria-label', 'View ' + job.title);
         card.append(content, element('span', 'job-card-action', 'View role'), link);
         return card;

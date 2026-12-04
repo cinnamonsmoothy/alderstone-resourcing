@@ -27,7 +27,7 @@
       return 'mailto:' + encodeURIComponent(job.email) + '?subject=' + encodeURIComponent('Application: ' + job.title);
     }
     if (job.phone) return 'tel:' + job.phone.replace(/[^+\d]/g, '');
-    return '../contact/index.html?type=Candidate&job=' + encodeURIComponent(job.title);
+    return '/contact/?type=Candidate&job=' + encodeURIComponent(job.title);
   }
 
   function render(job) {
@@ -46,6 +46,7 @@
     title.textContent = job.title;
     sector.textContent = job.sector || 'Vacancy';
     document.title = job.title + ' | Alderstone Resourcing';
+    document.querySelector('link[rel="canonical"]').href = 'https://alderstone-resourcing.co.uk/vacancies/role/?job=' + encodeURIComponent(job.slug);
     const descriptionMeta = document.querySelector('meta[name="description"]');
     if (descriptionMeta) descriptionMeta.content = job.summary || job.title + ' vacancy from Alderstone Resourcing.';
     addTextElements(meta, [job.location, job.employmentType, job.workplace, job.salaryDisplay], 'span');
