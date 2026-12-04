@@ -1,44 +1,256 @@
 {
-  "agriculture": [
-    {"id":33596704,"alt":"Farm workers harvesting crops in a field"},
-    {"id":15774656,"alt":"Workers picking crops together"},
-    {"id":37201232,"alt":"Field workers planting seedlings"},
-    {"id":37201231,"alt":"Farm worker tending a crop with a hand tool"},
-    {"id":40813256,"alt":"Workers sorting freshly harvested vegetables"},
-    {"id":11678433,"alt":"Farm workers packing broccoli into boxes"}
-  ],
-  "healthcare": [
-    {"id":18459210,"alt":"Caregiver assisting an older patient at their bedside"},
-    {"id":34328480,"alt":"Care professional helping an older person with a walker"},
-    {"id":33932453,"alt":"Healthcare worker supporting a person in a corridor"},
-    {"id":18459202,"alt":"Care team supporting older patients"},
-    {"id":3985299,"alt":"Nurse speaking with a patient during a check-up"},
-    {"id":18509793,"alt":"Receptionist taking notes at a nursing home desk"}
-  ],
-  "horticulture": [
-    {"id":36040372,"alt":"Nursery workers tending young plants"},
-    {"id":6231852,"alt":"Gardeners potting plants at a workbench"},
-    {"id":6231685,"alt":"Gardener caring for seedlings in a greenhouse"},
-    {"id":5230934,"alt":"Worker moving potted plants inside a glasshouse"},
-    {"id":7299994,"alt":"Worker harvesting plants in a greenhouse"},
-    {"id":5230933,"alt":"Nursery worker transporting potted plants on a trolley"}
-  ],
-  "shellfish-gathering": [
-    {"id":29984510,"alt":"Shellfish gatherer working on the shore at low tide"},
-    {"id":13966702,"alt":"Gathering team working along a coastal shoreline"},
-    {"id":15944118,"alt":"Worker inspecting oyster shells at an aquaculture facility"},
-    {"id":8826302,"alt":"Worker transferring gathered shellfish into a container"},
-    {"id":2819938,"alt":"Hands preparing an oyster beside the water"},
-    {"id":13813799,"alt":"Two workers gathering shellfish together on a tidal wetland"}
-  ],
-  "food-drink-processing-packaging": [
-    {"id":24394699,"alt":"Worker monitoring food production equipment"},
-    {"id":5953687,"alt":"Worker processing cheese in a food factory"},
-    {"id":5953728,"alt":"Gloved hands preparing food products in a factory"},
-    {"id":8450216,"alt":"Worker attaching a label to a glass bottle"},
-    {"id":16139708,"alt":"Workers checking and sorting coffee beans"},
-    {"id":5953801,"alt":"Worker in protective clothing in a hygienic dairy production area"},
-    {"id":31112251,"alt":"Warehouse operative organising inventory shelves"},
-    {"id":4487383,"alt":"Warehouse team handling a package for dispatch"}
-  ]
+    "agriculture":  [
+                        {
+                            "id":  33596704,
+                            "alt":  "Farm workers harvesting crops in a field"
+                        },
+                        {
+                            "id":  15774656,
+                            "alt":  "Workers picking crops together"
+                        },
+                        {
+                            "id":  37201232,
+                            "alt":  "Field workers planting seedlings"
+                        },
+                        {
+                            "id":  37201231,
+                            "alt":  "Farm worker tending a crop with a hand tool"
+                        },
+                        {
+                            "id":  40813256,
+                            "alt":  "Workers sorting freshly harvested vegetables"
+                        },
+                        {
+                            "id":  11678433,
+                            "alt":  "Farm workers packing broccoli into boxes"
+                        }
+                    ],
+    "healthcare":  [
+                       {
+                           "id":  18459210,
+                           "alt":  "Caregiver assisting an older patient at their bedside"
+                       },
+                       {
+                           "id":  34328480,
+                           "alt":  "Care professional helping an older person with a walker"
+                       },
+                       {
+                           "id":  33932453,
+                           "alt":  "Healthcare worker supporting a person in a corridor"
+                       },
+                       {
+                           "id":  18459202,
+                           "alt":  "Care team supporting older patients"
+                       },
+                       {
+                           "id":  3985299,
+                           "alt":  "Nurse speaking with a patient during a check-up"
+                       },
+                       {
+                           "id":  18509793,
+                           "alt":  "Receptionist taking notes at a nursing home desk"
+                       }
+                   ],
+    "horticulture":  [
+                         {
+                             "id":  36040372,
+                             "alt":  "Nursery workers tending young plants"
+                         },
+                         {
+                             "id":  6231852,
+                             "alt":  "Gardeners potting plants at a workbench"
+                         },
+                         {
+                             "id":  6231685,
+                             "alt":  "Gardener caring for seedlings in a greenhouse"
+                         },
+                         {
+                             "id":  5230934,
+                             "alt":  "Worker moving potted plants inside a glasshouse"
+                         },
+                         {
+                             "id":  7299994,
+                             "alt":  "Worker harvesting plants in a greenhouse"
+                         },
+                         {
+                             "id":  5230933,
+                             "alt":  "Nursery worker transporting potted plants on a trolley"
+                         }
+                     ],
+    "shellfish-gathering":  [
+                                {
+                                    "id":  29984510,
+                                    "alt":  "Shellfish gatherer working on the shore at low tide"
+                                },
+                                {
+                                    "id":  13966702,
+                                    "alt":  "Gathering team working along a coastal shoreline"
+                                },
+                                {
+                                    "id":  15944118,
+                                    "alt":  "Worker inspecting oyster shells at an aquaculture facility"
+                                },
+                                {
+                                    "id":  8826302,
+                                    "alt":  "Worker transferring gathered shellfish into a container"
+                                },
+                                {
+                                    "id":  2819938,
+                                    "alt":  "Hands preparing an oyster beside the water"
+                                },
+                                {
+                                    "id":  13813799,
+                                    "alt":  "Two workers gathering shellfish together on a tidal wetland"
+                                }
+                            ],
+    "food-drink-processing-packaging":  [
+                                            {
+                                                "id":  24394699,
+                                                "alt":  "Worker monitoring food production equipment"
+                                            },
+                                            {
+                                                "id":  5953687,
+                                                "alt":  "Worker processing cheese in a food factory"
+                                            },
+                                            {
+                                                "id":  5953728,
+                                                "alt":  "Gloved hands preparing food products in a factory"
+                                            },
+                                            {
+                                                "id":  8450216,
+                                                "alt":  "Worker attaching a label to a glass bottle"
+                                            },
+                                            {
+                                                "id":  16139708,
+                                                "alt":  "Workers checking and sorting coffee beans"
+                                            },
+                                            {
+                                                "id":  5953801,
+                                                "alt":  "Worker in protective clothing in a hygienic dairy production area"
+                                            },
+                                            {
+                                                "id":  31112251,
+                                                "alt":  "Warehouse operative organising inventory shelves"
+                                            },
+                                            {
+                                                "id":  4487383,
+                                                "alt":  "Warehouse team handling a package for dispatch"
+                                            }
+                                        ],
+    "warehousing-logistics-supply-chain":  [
+                                               {
+                                                   "alt":  "Worker organising warehouse stock",
+                                                   "file":  "role-31112251.jpg",
+                                                   "role":  "Warehouse Operatives"
+                                               },
+                                               {
+                                                   "alt":  "Warehouse worker preparing a parcel",
+                                                   "file":  "sector-warehouse-packing.jpg",
+                                                   "role":  "Pickers \u0026 Packers"
+                                               },
+                                               {
+                                                   "alt":  "Forklift driver working in a warehouse",
+                                                   "file":  "sector-forklift.jpg",
+                                                   "role":  "Forklift Drivers"
+                                               },
+                                               {
+                                                   "alt":  "Warehouse team handling goods",
+                                                   "file":  "sector-warehouse.jpg",
+                                                   "role":  "Goods-In/Out Clerks"
+                                               },
+                                               {
+                                                   "alt":  "Warehouse colleagues working together",
+                                                   "file":  "role-4487383.jpg",
+                                                   "role":  "Team Leaders"
+                                               },
+                                               {
+                                                   "alt":  "Warehouse team on the operations floor",
+                                                   "file":  "sector-warehouse.jpg",
+                                                   "role":  "Shift Supervisors"
+                                               },
+                                               {
+                                                   "alt":  "Office team coordinating their work",
+                                                   "file":  "sector-admin.jpg",
+                                                   "role":  "Transport Planners"
+                                               },
+                                               {
+                                                   "alt":  "Stock organisation in a warehouse",
+                                                   "file":  "role-31112251.jpg",
+                                                   "role":  "Warehouse Managers"
+                                               }
+                                           ],
+    "manufacturing-light-industrial":  [
+                                           {
+                                               "alt":  "Factory worker at a production machine",
+                                               "file":  "sector-manufacturing.jpg",
+                                               "role":  "Production \u0026 Assembly Operatives"
+                                           },
+                                           {
+                                               "alt":  "Industrial worker operating machinery",
+                                               "file":  "sector-machine.jpg",
+                                               "role":  "Machine Minders"
+                                           },
+                                           {
+                                               "alt":  "Workers checking products for quality",
+                                               "file":  "role-16139708.jpg",
+                                               "role":  "Quality Control Inspectors"
+                                           },
+                                           {
+                                               "alt":  "Gloved worker preparing products on a production line",
+                                               "file":  "role-5953728.jpg",
+                                               "role":  "Packaging Operatives"
+                                           },
+                                           {
+                                               "alt":  "Technician working with industrial equipment",
+                                               "file":  "sector-machine.jpg",
+                                               "role":  "Maintenance Technicians"
+                                           },
+                                           {
+                                               "alt":  "Worker on the factory floor",
+                                               "file":  "sector-manufacturing.jpg",
+                                               "role":  "Line Leaders"
+                                           },
+                                           {
+                                               "alt":  "Worker overseeing industrial machinery",
+                                               "file":  "sector-machine.jpg",
+                                               "role":  "Production Supervisors"
+                                           }
+                                       ],
+    "commercial-admin-operations":  [
+                                        {
+                                            "alt":  "Colleagues working with documents in an office",
+                                            "file":  "sector-admin.jpg",
+                                            "role":  "Administrators"
+                                        },
+                                        {
+                                            "alt":  "Customer service colleagues working at laptops",
+                                            "file":  "sector-customer-service.jpg",
+                                            "role":  "Customer Service Advisors"
+                                        },
+                                        {
+                                            "alt":  "Office team coordinating business tasks",
+                                            "file":  "sector-commercial.jpg",
+                                            "role":  "Logistics \u0026 Supply Chain Coordinators"
+                                        },
+                                        {
+                                            "alt":  "Office employee working with documents and a laptop",
+                                            "file":  "sector-admin.jpg",
+                                            "role":  "Data Entry Clerks"
+                                        },
+                                        {
+                                            "alt":  "Receptionist taking notes at a front desk",
+                                            "file":  "role-18509793.jpg",
+                                            "role":  "Receptionists"
+                                        },
+                                        {
+                                            "alt":  "Team discussing office work",
+                                            "file":  "sector-commercial.jpg",
+                                            "role":  "Operations Coordinators"
+                                        },
+                                        {
+                                            "alt":  "Office colleagues planning their work",
+                                            "file":  "sector-admin.jpg",
+                                            "role":  "Office Managers"
+                                        }
+                                    ]
 }

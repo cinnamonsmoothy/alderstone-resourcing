@@ -1,4 +1,7 @@
 :root{
+  --photo-sector-warehouse: url("../images/stock/sector-warehouse.jpg");
+  --photo-sector-manufacturing: url("../images/stock/sector-manufacturing.jpg");
+  --photo-sector-commercial: url("../images/stock/sector-commercial.jpg");
   --photo-healthcare: url("../images/stock/healthcare.jpg");
   --photo-agriculture: url("../images/stock/agriculture.jpg");
   --photo-horticulture: url("../images/stock/horticulture.jpg");

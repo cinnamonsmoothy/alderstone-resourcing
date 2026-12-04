@@ -1,42 +1,82 @@
 {
-  "healthcare": {
-    "id": 29372727,
-    "source": "https://www.pexels.com/photo/elderly-caregiver-assisting-senior-woman-at-home-29372727/",
-    "url": "https://images.pexels.com/photos/29372727/pexels-photo-29372727.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  },
-  "agriculture": {
-    "id": 6877845,
-    "source": "https://www.pexels.com/photo/people-working-in-a-field-harvesting-crops-6877845/",
-    "url": "https://images.pexels.com/photos/6877845/pexels-photo-6877845.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  },
-  "horticulture": {
-    "id": 6508547,
-    "source": "https://www.pexels.com/photo/man-person-people-woman-6508547/",
-    "url": "https://images.pexels.com/photos/6508547/pexels-photo-6508547.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  },
-  "shellfish-gathering": {
-    "id": 8824667,
-    "source": "https://www.pexels.com/photo/fishing-sea-mountains-nature-8824667/",
-    "url": "https://images.pexels.com/photos/8824667/pexels-photo-8824667.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  },
-  "food-drink-processing-packaging": {
-    "id": 5953687,
-    "source": "https://www.pexels.com/photo/woman-in-uniform-working-on-food-industry-factory-5953687/",
-    "url": "https://images.pexels.com/photos/5953687/pexels-photo-5953687.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  },
-  "hero": {
-    "id": 6877971,
-    "source": "https://www.pexels.com/photo/people-working-in-a-field-6877971/",
-    "url": "https://images.pexels.com/photos/6877971/pexels-photo-6877971.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  },
-  "about": {
-    "id": 29267520,
-    "source": "https://www.pexels.com/photo/diverse-team-meeting-in-modern-office-space-29267520/",
-    "url": "https://images.pexels.com/photos/29267520/pexels-photo-29267520.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  },
-  "people": {
-    "id": 36812120,
-    "source": "https://www.pexels.com/photo/greenhouse-workers-using-digital-tablet-for-plant-care-36812120/",
-    "url": "https://images.pexels.com/photos/36812120/pexels-photo-36812120.jpeg?auto=compress&cs=tinysrgb&w=1800&q=85"
-  }
+    "healthcare":  {
+                       "id":  29372727,
+                       "source":  "https://www.pexels.com/photo/elderly-caregiver-assisting-senior-woman-at-home-29372727/",
+                       "url":  "https://images.pexels.com/photos/29372727/pexels-photo-29372727.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+                   },
+    "agriculture":  {
+                        "id":  6877845,
+                        "source":  "https://www.pexels.com/photo/people-working-in-a-field-harvesting-crops-6877845/",
+                        "url":  "https://images.pexels.com/photos/6877845/pexels-photo-6877845.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+                    },
+    "horticulture":  {
+                         "id":  6508547,
+                         "source":  "https://www.pexels.com/photo/man-person-people-woman-6508547/",
+                         "url":  "https://images.pexels.com/photos/6508547/pexels-photo-6508547.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+                     },
+    "shellfish-gathering":  {
+                                "id":  8824667,
+                                "source":  "https://www.pexels.com/photo/fishing-sea-mountains-nature-8824667/",
+                                "url":  "https://images.pexels.com/photos/8824667/pexels-photo-8824667.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+                            },
+    "food-drink-processing-packaging":  {
+                                            "id":  5953687,
+                                            "source":  "https://www.pexels.com/photo/woman-in-uniform-working-on-food-industry-factory-5953687/",
+                                            "url":  "https://images.pexels.com/photos/5953687/pexels-photo-5953687.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+                                        },
+    "hero":  {
+                 "id":  6877971,
+                 "source":  "https://www.pexels.com/photo/people-working-in-a-field-6877971/",
+                 "url":  "https://images.pexels.com/photos/6877971/pexels-photo-6877971.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+             },
+    "about":  {
+                  "id":  29267520,
+                  "source":  "https://www.pexels.com/photo/diverse-team-meeting-in-modern-office-space-29267520/",
+                  "url":  "https://images.pexels.com/photos/29267520/pexels-photo-29267520.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+              },
+    "people":  {
+                   "id":  36812120,
+                   "source":  "https://www.pexels.com/photo/greenhouse-workers-using-digital-tablet-for-plant-care-36812120/",
+                   "url":  "https://images.pexels.com/photos/36812120/pexels-photo-36812120.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1800\u0026q=85"
+               },
+    "sector-customer-service":  {
+                                    "url":  "https://images.pexels.com/photos/7709139/pexels-photo-7709139.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1600\u0026q=82",
+                                    "source":  "https://www.pexels.com/photo/7709139/",
+                                    "id":  7709139
+                                },
+    "sector-forklift":  {
+                            "url":  "https://images.pexels.com/photos/13532504/pexels-photo-13532504.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1600\u0026q=82",
+                            "source":  "https://www.pexels.com/photo/13532504/",
+                            "id":  13532504
+                        },
+    "sector-commercial":  {
+                              "url":  "https://images.pexels.com/photos/7792836/pexels-photo-7792836.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1600\u0026q=82",
+                              "source":  "https://www.pexels.com/photo/7792836/",
+                              "id":  7792836
+                          },
+    "sector-machine":  {
+                           "url":  "https://images.pexels.com/photos/32845670/pexels-photo-32845670.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1600\u0026q=82",
+                           "source":  "https://www.pexels.com/photo/32845670/",
+                           "id":  32845670
+                       },
+    "sector-manufacturing":  {
+                                 "url":  "https://images.pexels.com/photos/32407077/pexels-photo-32407077.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1600\u0026q=82",
+                                 "source":  "https://www.pexels.com/photo/32407077/",
+                                 "id":  32407077
+                             },
+    "sector-admin":  {
+                         "url":  "https://images.pexels.com/photos/7971332/pexels-photo-7971332.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1600\u0026q=82",
+                         "source":  "https://www.pexels.com/photo/7971332/",
+                         "id":  7971332
+                     },
+    "sector-warehouse":  {
+                             "url":  "https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1600\u0026q=82",
+                             "source":  "https://www.pexels.com/photo/4487383/",
+                             "id":  4487383
+                         },
+    "sector-warehouse-packing":  {
+                                     "url":  "https://images.pexels.com/photos/6169166/pexels-photo-6169166.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=800\u0026q=80",
+                                     "source":  "https://www.pexels.com/photo/male-employee-looking-at-a-parcel-6169166/",
+                                     "id":  6169166
+                                 }
 }
