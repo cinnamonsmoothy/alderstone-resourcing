@@ -94,12 +94,12 @@ header.scrolled .nav>.btn:hover{background:var(--gold);color:var(--deep)}
 .cta .container{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
 .cta h2{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.04em}
 .cta p{margin:0}
-.cta-contacts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cta-contacts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;min-width:0}
 .cta-contacts a{background:#ffffff32;border:1px solid #193d3d33;padding:19px;border-radius:8px}
 .cta-contacts a:hover{background:#fff9}
 .cta-contacts small,.cta-contacts strong{display:block}
-.cta-contacts small{font-size:11px;text-transform:uppercase;letter-spacing:.7px}
-.cta-contacts strong{font-size:15px}
+.cta-contacts small{font-size:11px;text-transform:uppercase;letter-spacing:.7px;margin-bottom:7px;line-height:1.5}
+.cta-contacts strong{font-size:15px;line-height:1.6;overflow-wrap:anywhere}
 .footer{background:var(--deep);color:#c4d8d2;padding:62px 0 105px}
 .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:55px}
 .footer-brand{display:block;width:235px;margin-bottom:22px}
@@ -283,7 +283,7 @@ header.scrolled .nav>.btn:hover{background:var(--gold);color:var(--deep)}
 .pillar-number{display:block;font:600 13px/1 var(--font);color:#14785f;margin-bottom:28px}
 .value-pillar h3{font-size:23px;line-height:1.3;color:var(--navy);letter-spacing:-.025em}
 .value-pillar p{color:var(--muted);font-size:15px;margin-bottom:0}
-.cta-location{border-top:1px solid #193d3d33;padding:18px 0}
+.cta-location{background:#ffffff32;border:1px solid #193d3d33;padding:19px;border-radius:8px}
 .cta-location small{display:block;font-size:12px;margin-bottom:5px}
 .cta-location strong{font-size:15px}
 @media(max-width:1000px){.sector:nth-child(7){grid-column:span 3}}

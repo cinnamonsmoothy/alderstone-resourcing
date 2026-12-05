@@ -15,5 +15,43 @@ el.classList.add('reveal');
 observer.observe(el);
 });
 }
-const form=document.querySelector('#enquiry-form');if(form){const cfg=window.ALDERSTONE_CONFIG||{}, result=document.querySelector('#form-result');const type=new URLSearchParams(location.search).get('type');if(type&&[...form.type.options].some(o=>o.value===type))form.type.value=type;const sector=new URLSearchParams(location.search).get('sector');if(sector&&[...form.sector.options].some(o=>o.value===sector))form.sector.value=sector;const job=new URLSearchParams(location.search).get('job');if(job)form.message.value='I am interested in applying for: '+job+'\n\n';const submit=form.querySelector('button');if(cfg.email){submit.textContent='Open email draft';document.querySelector('#contact-note').textContent='Your email app will open with your enquiry ready to send.';}form.addEventListener('submit',async e=>{e.preventDefault();const data=new FormData(form);const subject='Alderstone – '+data.get('type');const body=[['Name',data.get('name')],['Email',data.get('email')],['Organisation',data.get('organisation')],['Sector',data.get('sector')],['Message',data.get('message')]].filter(x=>x[1]).map(x=>x.join(': ')).join('\n');if(cfg.email){location.href='mailto:'+cfg.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);result.textContent='Email draft requested. Please send it from your email app.';}else{try{await navigator.clipboard.writeText(subject+'\n'+body);result.textContent='Enquiry copied. It has not been sent.';}catch{result.textContent=subject+'\n'+body+'\n\nCopy this enquiry manually. It has not been sent.';}}});}
+const form = document.querySelector('#enquiry-form');
+if (form) {
+  const cfg = window.ALDERSTONE_CONFIG || {};
+  const result = document.querySelector('#form-result');
+  const params = new URLSearchParams(location.search);
+  for (const name of ['type', 'sector']) {
+    const value = params.get(name);
+    if (value && [...form[name].options].some(option => option.value === value)) form[name].value = value;
+  }
+  const job = params.get('job');
+  if (job) form.message.value = 'I am interested in applying for: ' + job + '\n\n';
+  if (cfg.email) {
+    form.querySelector('button').textContent = 'Open email draft';
+    document.querySelector('#contact-note').textContent = 'Your email app will open with your enquiry ready to send. Attach your CV there if you are registering for work, then send the draft.';
+  }
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const subject = 'Alderstone – ' + data.get('type');
+    const body = [
+      ['Name', data.get('name')], ['Email', data.get('email')],
+      ['Organisation', data.get('organisation')], ['Sector', data.get('sector')],
+      ['Message', data.get('message')],
+      ['Privacy consent', data.get('consent') === 'agreed' ? 'Agreed to use of my details for this enquiry or work opportunities; Privacy Policy reviewed.' : '']
+    ].filter(item => item[1]).map(item => item.join(': ')).join('\n');
+    if (cfg.email) {
+      location.href = 'mailto:' + cfg.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      result.textContent = 'Email draft requested. Attach your CV if applicable and send it from your email app.';
+    } else {
+      try {
+        await navigator.clipboard.writeText(subject + '\n' + body);
+        result.textContent = 'Enquiry copied. It has not been sent.';
+      } catch {
+        result.textContent = subject + '\n' + body + '\n\nCopy this enquiry manually. It has not been sent.';
+      }
+    }
+  });
+}
 })();

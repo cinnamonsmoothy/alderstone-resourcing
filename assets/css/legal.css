@@ -32,5 +32,8 @@
 @media(max-width:800px){.footer-company{grid-template-columns:1fr 1fr;gap:24px}.footer-company>div:first-child{grid-column:1/-1}}
 @media(max-width:600px){.footer-company{grid-template-columns:1fr;gap:20px;text-align:center}.footer-company>div:first-child{grid-column:auto}.footer-bottom-row{justify-content:center;flex-direction:column;text-align:center;gap:14px}.footer-legal-links{justify-content:center}.legal-document-body{padding:0 16px 16px}.legal-document summary{padding:18px}}
 .privacy-note{font-size:14px;line-height:1.6;margin-top:18px}
+.enquiry-consent{display:flex;align-items:flex-start;gap:12px;font-size:14px;line-height:1.6;margin:20px 0}
+.enquiry-consent input{flex:0 0 auto;width:18px;height:18px;margin:3px 0 0;accent-color:var(--navy)}
+.enquiry-consent a{color:#14785f;text-decoration:underline;text-underline-offset:3px}
 .print-only{display:none}
 @media print{html,body{background:white!important;color:black!important}header,.footer,.whatsapp-float,.skip,.legal-actions,.site-loader{display:none!important}.hero{background:none!important;color:black!important;min-height:0!important}.hero::before,.hero::after{display:none!important}.hero .hero-inner{padding:0!important}.hero h1{color:black!important;font-size:28px!important}.hero p{color:black!important}.section{padding:12px 0!important}.container{width:100%!important}.legal-content{max-width:none;font:11pt/1.5 Arial,sans-serif}.legal-content h2{font-size:16pt;break-after:avoid}.legal-table{font-size:10pt}.legal-table tr{break-inside:avoid}.legal-note{background:white}.print-only{display:block}.reveal{opacity:1!important;transform:none!important}a{color:black!important}}

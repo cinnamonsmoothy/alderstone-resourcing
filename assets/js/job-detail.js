@@ -23,11 +23,7 @@
   }
 
   function applicationUrl(job) {
-    if (job.email) {
-      return 'mailto:' + encodeURIComponent(job.email) + '?subject=' + encodeURIComponent('Application: ' + job.title);
-    }
-    if (job.phone) return 'tel:' + job.phone.replace(/[^+\d]/g, '');
-    return '/contact/?type=Candidate&job=' + encodeURIComponent(job.title);
+    return '/contact/?type=Candidate&job=' + encodeURIComponent(job.title) + '#enquiry-form';
   }
 
   function render(job) {
@@ -77,7 +73,7 @@
     });
 
     apply.href = applicationUrl(job);
-    document.querySelector('#job-apply-note').textContent = job.email ? 'Your email app will open. Please send your application from there.' : job.phone ? 'Call the number above to discuss this role.' : 'Contact our team to discuss this opportunity.';
+    document.querySelector('#job-apply-note').textContent = 'Review the privacy information and complete your enquiry to open an email draft. Attach your CV in your email app before sending.';
     unavailable.hidden = true;
     content.hidden = false;
     root.setAttribute('aria-busy', 'false');
